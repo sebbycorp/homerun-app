@@ -11,7 +11,7 @@ struct PlayView: View {
             } else {
                 if !session.externalDisplayConnected {
                     ProjectorBoard()
-                        .frame(maxHeight: 280)
+                        .frame(maxHeight: 360)
                         .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                 }
 
