@@ -14,7 +14,11 @@ This repository cannot be installed from Linux. On a Mac:
 
 Set the phone side-on to the tee, about 10 feet from the ball, with the ball and the first stretch of flight in frame. Enter the camera-to-ball distance, pick a fence, and start the derby. A clean track posts to the projector. The phone asks for a correction only when the track fails or the numbers are outside a normal swing.
 
-Distance on the board is an estimate from a flight model. Exit speed is a camera estimate. No accuracy claim is printed until a device pass compares readings with a known reference.
+The projector shows a cartoon field with smashable targets at increasing distances. A hit breaks every target its estimated carry reaches. Farther hits break more targets and score more points. The board shows the smash, the points from that swing, and the running score in large type, and it still shows exit speed and estimated distance.
+
+Distance on the board is an estimate from a flight model. Exit speed is a camera estimate. Smash points use that same estimated carry. No accuracy claim is printed until a device pass compares readings with a known reference.
+
+A turn is still 10 swings, with a chosen fence and one to four hitters. The leader is the hitter with the most smash points. Home runs, then total feet, break a tie.
 
 ## Tests
 

@@ -225,7 +225,14 @@ final class SessionModel: ObservableObject {
             self.game = game
         }
         save(draft: draft, flight: flight, homer: homer)
-        statusMessage = homer ? "Home run." : "Swing posted."
+        let smash = SmashBoard.smash(carryFeet: flight.carryFeet)
+        if smash.clearedField {
+            statusMessage = "Field cleared. \(smash.points) points."
+        } else if smash.smashedAnything {
+            statusMessage = "Smash. \(smash.points) points."
+        } else {
+            statusMessage = homer ? "Home run." : "Swing posted."
+        }
         if game?.currentTurnComplete == true {
             screen = .betweenHitters
         } else {

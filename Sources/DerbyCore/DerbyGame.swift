@@ -12,13 +12,22 @@ public struct HitterStanding: Equatable, Sendable, Identifiable {
     public var totalFeet: Double
     public var longestFeet: Double
     public var swingsTaken: Int
+    public var smashPoints: Int
 
-    public init(name: String, homeRuns: Int = 0, totalFeet: Double = 0, longestFeet: Double = 0, swingsTaken: Int = 0) {
+    public init(
+        name: String,
+        homeRuns: Int = 0,
+        totalFeet: Double = 0,
+        longestFeet: Double = 0,
+        swingsTaken: Int = 0,
+        smashPoints: Int = 0
+    ) {
         self.name = name
         self.homeRuns = homeRuns
         self.totalFeet = totalFeet
         self.longestFeet = longestFeet
         self.swingsTaken = swingsTaken
+        self.smashPoints = smashPoints
     }
 }
 
@@ -70,8 +79,14 @@ public struct DerbyGame: Equatable, Sendable {
         rankedStandings.first
     }
 
+    public var lastSmash: SmashResult? {
+        guard case let .measured(_, _, carry, _) = lastSwing else { return nil }
+        return SmashBoard.smash(carryFeet: carry)
+    }
+
     public var rankedStandings: [HitterStanding] {
         standings.sorted { lhs, rhs in
+            if lhs.smashPoints != rhs.smashPoints { return lhs.smashPoints > rhs.smashPoints }
             if lhs.homeRuns != rhs.homeRuns { return lhs.homeRuns > rhs.homeRuns }
             if lhs.totalFeet != rhs.totalFeet { return lhs.totalFeet > rhs.totalFeet }
             return lhs.longestFeet > rhs.longestFeet
@@ -87,6 +102,7 @@ public struct DerbyGame: Equatable, Sendable {
             hitter.totalFeet += max(carry, 0)
             hitter.longestFeet = max(hitter.longestFeet, carry)
             if isHomeRun { hitter.homeRuns += 1 }
+            hitter.smashPoints += SmashBoard.smash(carryFeet: carry).points
         }
         standings[currentHitterIndex] = hitter
         canRetakeFailedTrack = true

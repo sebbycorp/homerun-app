@@ -19,6 +19,7 @@ struct SetupView: View {
                     guideRow("Use daylight or a bright bay. Short exposure needs light.")
                     guideRow("Turn off Adaptive Power Mode if the phone sleeps mid-round.")
                     guideRow("AirPlay from Control Center before the first swing.")
+                    guideRow("Farther hits smash more targets on the projector and score more points.")
                 }
                 .padding(16)
                 .background(Theme.panel, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
