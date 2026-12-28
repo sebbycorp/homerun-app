@@ -1,0 +1,252 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B100000000000000000000C8 /* HomeRunApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000064 /* HomeRunApp.swift */; };
+		B100000000000000000000C9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000065 /* Theme.swift */; };
+		B100000000000000000000CA /* SessionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000066 /* SessionModel.swift */; };
+		B100000000000000000000CB /* CameraSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000067 /* CameraSession.swift */; };
+		B100000000000000000000CC /* CameraPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000068 /* CameraPreview.swift */; };
+		B100000000000000000000CD /* BallTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000069 /* BallTracker.swift */; };
+		B100000000000000000000CE /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000006A /* RootView.swift */; };
+		B100000000000000000000CF /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000006B /* SetupView.swift */; };
+		B100000000000000000000D0 /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000006C /* PlayView.swift */; };
+		B100000000000000000000D1 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000006D /* ReviewView.swift */; };
+		B100000000000000000000D2 /* ProjectorBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000006E /* ProjectorBoard.swift */; };
+		B100000000000000000000D3 /* BetweenHittersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000006F /* BetweenHittersView.swift */; };
+		B100000000000000000000D4 /* ExternalDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000070 /* ExternalDisplay.swift */; };
+		B1000000000000000000012C /* DerbyCore in Frameworks */ = {isa = PBXBuildFile; productRef = B1000000000000000000000B /* DerbyCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000006 /* HomeRunDerby.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HomeRunDerby.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000064 /* HomeRunApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRunApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000065 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B10000000000000000000066 /* SessionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000067 /* CameraSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSession.swift; sourceTree = "<group>"; };
+		B10000000000000000000068 /* CameraPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreview.swift; sourceTree = "<group>"; };
+		B10000000000000000000069 /* BallTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallTracker.swift; sourceTree = "<group>"; };
+		B1000000000000000000006A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B1000000000000000000006B /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		B1000000000000000000006C /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
+		B1000000000000000000006D /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		B1000000000000000000006E /* ProjectorBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectorBoard.swift; sourceTree = "<group>"; };
+		B1000000000000000000006F /* BetweenHittersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetweenHittersView.swift; sourceTree = "<group>"; };
+		B10000000000000000000070 /* ExternalDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalDisplay.swift; sourceTree = "<group>"; };
+		B10000000000000000000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B10000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000000000000000000012C /* DerbyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B10000000000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000008 /* App */,
+				B10000000000000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B10000000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000006 /* HomeRunDerby.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000008 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000064 /* HomeRunApp.swift */,
+				B10000000000000000000065 /* Theme.swift */,
+				B10000000000000000000066 /* SessionModel.swift */,
+				B10000000000000000000067 /* CameraSession.swift */,
+				B10000000000000000000068 /* CameraPreview.swift */,
+				B10000000000000000000069 /* BallTracker.swift */,
+				B1000000000000000000006A /* RootView.swift */,
+				B1000000000000000000006B /* SetupView.swift */,
+				B1000000000000000000006C /* PlayView.swift */,
+				B1000000000000000000006D /* ReviewView.swift */,
+				B1000000000000000000006E /* ProjectorBoard.swift */,
+				B1000000000000000000006F /* BetweenHittersView.swift */,
+				B10000000000000000000070 /* ExternalDisplay.swift */,
+				B10000000000000000000012 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B10000000000000000000002 /* HomeRunDerby */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1000000000000000000000D /* Build configuration list for PBXNativeTarget "HomeRunDerby" */;
+			buildPhases = (
+				B10000000000000000000003 /* Sources */,
+				B10000000000000000000004 /* Frameworks */,
+				B10000000000000000000005 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = HomeRunDerby;
+			packageProductDependencies = (
+				B1000000000000000000000B /* DerbyCore */,
+			);
+			productName = HomeRunDerby;
+			productReference = B10000000000000000000006 /* HomeRunDerby.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B10000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B1000000000000000000000C /* Build configuration list for PBXProject "HomeRunDerby" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = B10000000000000000000007;
+			packageReferences = (B1000000000000000000000A /* XCLocalSwiftPackageReference "DerbyCore" */);
+			productRefGroup = B10000000000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (B10000000000000000000002 /* HomeRunDerby */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B10000000000000000000005 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100000000000000000000C8 /* HomeRunApp.swift in Sources */,
+				B100000000000000000000C9 /* Theme.swift in Sources */,
+				B100000000000000000000CA /* SessionModel.swift in Sources */,
+				B100000000000000000000CB /* CameraSession.swift in Sources */,
+				B100000000000000000000CC /* CameraPreview.swift in Sources */,
+				B100000000000000000000CD /* BallTracker.swift in Sources */,
+				B100000000000000000000CE /* RootView.swift in Sources */,
+				B100000000000000000000CF /* SetupView.swift in Sources */,
+				B100000000000000000000D0 /* PlayView.swift in Sources */,
+				B100000000000000000000D1 /* ReviewView.swift in Sources */,
+				B100000000000000000000D2 /* ProjectorBoard.swift in Sources */,
+				B100000000000000000000D3 /* BetweenHittersView.swift in Sources */,
+				B100000000000000000000D4 /* ExternalDisplay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B1000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B1000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B10000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sebastian.homerunderby;
+				PRODUCT_NAME = HomeRunDerby;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B10000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sebastian.homerunderby;
+				PRODUCT_NAME = HomeRunDerby;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B1000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (B1000000000000000000000E /* Debug */, B1000000000000000000000F /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B1000000000000000000000D = {isa = XCConfigurationList; buildConfigurations = (B10000000000000000000010 /* Debug */, B10000000000000000000011 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B1000000000000000000000A /* XCLocalSwiftPackageReference "DerbyCore" */ = {isa = XCLocalSwiftPackageReference; relativePath = .; };
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B1000000000000000000000B /* DerbyCore */ = {isa = XCSwiftPackageProductDependency; package = B1000000000000000000000A /* XCLocalSwiftPackageReference "DerbyCore" */; productName = DerbyCore; };
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B10000000000000000000001 /* Project object */;
+}
